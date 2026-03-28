@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <style>
+        /* Container to align cards side-by-side */
+.services-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 50px 10%;
+    background-color: #f4f7f6; /* Subtle light background */
+}
+
+/* The Card Look */
+.service-card {
+    background: #ffffff;
+    border-radius: 25px;
+    width: 500px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+}
+
+.card-img-container img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+.card-body {
+    padding: 30px;
+}
+
+.card-body h3 {
+    font-size: 1.8rem;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.card-body p {
+    color: #666;
+    margin-bottom: 25px;
+    line-height: 1.6;
+}
+
+/* THE PINK BUTTONS */
+.btn-read-more {
+    display: inline-block;
+    padding: 12px 28px;
+    background-color: #2b5d34; /* Start with your brand green */
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+/* When the button is hovered or clicked, it turns Pink */
+.btn-read-more:hover, 
+.btn-read-more:active {
+    background-color: #FF69B4; /* Hot Pink color */
+    box-shadow: 0 5px 15px rgba(255, 105, 180, 0.4);
+    transform: scale(1.05);
+}
+    </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services - Cerid Taskflow Limited</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="services-hero">
+        <nav class="navbar">
+            <div class="logo">
+                <h1>Cerid</h1>
+                <p>People. Passion</p>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="contacts.html">Contact</a></li>
+            </ul>
+        </nav>
+
+        <div class="hero-content">
+            <h1>Our Services</h1>
+            <p>From Innovative Design to Meticulous Maintenance, We Deliver Exceptional Results Tailored to your vision.</p>
+        </div>
+    </header>
+
+    <main class="services-main">
+        <div class="intro-heading">
+            <span>🍃 ALL SERVICES</span>
+            <h2>What we offer the Customer:</h2>
+        </div>
+
+        <section class="service-detail">
+            <h3>On-Site Dedicated Labour Force</h3>
+            
+            <div class="text-block">
+                <p>At Cerid, we understand the importance of having the right workforce to meet your business demands. Our tailored staffing solutions help you operate efficiently and cost-effectively by matching labour to your specific workload.</p>
+                
+                <p>We recruit and assign a dedicated labour force to work directly at your location. We optimize your operations by closely aligning labour availability with your actual workload.</p>
+                
+                <p>By managing every aspect of the contracted labour—from recruitment to day-to-day oversight—we simplify workforce management, allowing you to focus on your core business.</p>
+            </div>
+        </section>
+    </main>
+
+</body>
+<section class="services-grid-section">
+    <div class="grid-container">
+        
+        <div class="service-card">
+            <div class="card-image">
+                <img src="images folder/industrial relations.png" alt="Employee Relations">
+            </div>
+            <div class="card-content">
+                <h3>Employee Relations</h3>
+                <p>Recruitment, vetting & conducting background checks for employees</p>
+                <a href="employee relations.html" class="read-more-btn">Read more</a>
+            </div>
+        </div>
+
+        <div class="service-card">
+            <div class="card-image">
+                <img src="images folder/homepagebackground.png.jpeg" alt="Industrial Relations">
+            </div>
+            <div class="card-content">
+                <h3>Industrial Relations</h3>
+                <p>Handling injury cases at workplace as prescribed by WIBA and DOSH</p>
+                <a href="industrial relations.html" class="read-more-btn">Read more</a>
+            </div>
+        </div>
+
+</section>
+
+<section class="services-container">
+    <div class="service-card">
+        <div class="card-img-container">
+            <img src="images folder/thumbs up.png" alt="Health Safety and Environment">
+        </div>
+        <div class="card-body">
+            <h3>Health, Safety & Environment Relations</h3>
+            <p>Provision of prescribed PPEs and ensuring a safe working atmosphere for all staff.</p>
+            <a href="healthy safety relations.html" class="btn-read-more">Read more</a>
+        </div>
+    </div>
+
+    <div class="service-card">
+        <div class="card-img-container">
+            <img src="images folder/gvt relations.png" alt="Government Relations">
+        </div>
+        <div class="card-body">
+            <h3>Government Relations</h3>
+            <p>Remittance of government statutory deductions KRA, NSSF & NHIF.</p>
+            <a href="govt relations.html" class="btn-read-more">Read more</a>
+        </div>
+    </div>
+</section>
+        </div>
+    </div>
+</section>
+
+<style>
+    .main-footer {
+        background-color: #1a3a20; /* Darker version of your brand green */
+        color: #ffffff;
+        padding: 60px 10% 20px;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    .footer-container {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 40px;
+        margin-bottom: 40px;
+    }
+
+    .footer-section h3 {
+        color: #FF69B4; /* Your signature Pink */
+        font-size: 1.4rem;
+        margin-bottom: 20px;
+        position: relative;
+    }
+
+    .footer-section h3::after {
+        content: '';
+        display: block;
+        width: 50px;
+        height: 2px;
+        background: #FF69B4;
+        margin-top: 8px;
+    }
+
+    .footer-section p, .footer-section li {
+        color: #d1d1d1;
+        font-size: 0.95rem;
+        line-height: 1.8;
+        list-style: none;
+    }
+
+    .footer-section ul {
+        padding: 0;
+    }
+
+    .footer-section ul li a {
+        color: #d1d1d1;
+        text-decoration: none;
+        transition: 0.3s;
+    }
+
+    .footer-section ul li a:hover {
+        color: #FF69B4; /* Glow pink on hover */
+        padding-left: 5px;
+    }
+
+    .footer-bottom {
+        text-align: center;
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+        padding-top: 20px;
+        font-size: 0.85rem;
+        color: #aaa;
+    }
+
+    .pink-heart {
+        color: #FF69B4;
+    }
+</style>
+
+<footer class="main-footer">
+    <div class="footer-container">
+        
+        <div class="footer-section">
+            <h3>Cerid Taskflow Ltd</h3>
+            <p>Your trusted partner in Labor Management, Recruitment, and Statutory Compliance across Kenya. We simplify your task flow so you can focus on growth.</p>
+        </div>
+
+        <div class="footer-section">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html">Our Services</a></li>
+                <li><a href="healthy safety relations.html">HSE Relations</a></li>
+                <li><a href="govt relations.html">Government Compliance</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-section">
+            <h3>Contact Us</h3>
+            <ul>
+                <li>📍 Nairobi, Kenya</li>
+                <li>📧 ceridtaskflow@gmail.com</li>
+                <li>📞 +254 700095077/0757886904</li>
+                <li>🕒 Mon - Sat: 8:00 AM - 5:00 PM</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2026 Cerid Taskflow Limited. Designed with <span class="pink-heart">❤</span> for Excellence.</p>
+    </div>
+</footer>
+</html>

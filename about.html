@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Cerid Taskflow Limited</title>
+    <style>
+        .details-section {
+    padding: 60px 10%;
+    background-color: #ffffff;
+    color: #333;
+}
+
+.container {
+    display: flex;
+    gap: 50px; /* Space between the two columns */
+    line-height: 1.6;
+}
+
+.column {
+    flex: 1; /* Makes columns equal width */
+}
+
+h3 {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    color: #1a1a1a;
+    text-transform: uppercase;
+}
+
+.sub-heading {
+    margin-top: 40px;
+}
+
+.star-heading {
+    color: #1a1a1a;
+}
+
+p {
+    margin-bottom: 15px;
+    font-size: 1rem;
+    text-align: justify;
+}
+
+.labour-list {
+    margin: 20px 0;
+    padding-left: 20px;
+}
+
+.labour-list li {
+    margin-bottom: 10px;
+    font-weight: bold;
+    list-style-type: disc;
+}
+
+/* Responsive Design: Stack columns on small screens */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+    }
+}
+
+
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Arial, sans-serif;
+        }
+
+ /* THE BACKGROUND IMAGE SECTION */
+        .main-container {
+            height: 100vh;
+            width: 100%;
+            /* Replace 'office.jpg' with your actual image file name */
+            background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), 
+                              url('https://images.unsplash.com/photo-1600880212319-7524feb27263?auto=format&fit=crop&q=80&w=2070');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            color: white;
+            display: flex;
+            flex-direction: column;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 40px 8%;
+        }
+
+        .logo h1 { font-size: 2.5rem; line-height: 1; }
+        .logo p { font-size: 0.9rem; letter-spacing: 1px; }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 30px;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #76ff03; /* Bright green hover */
+        }
+
+        .content {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 0 8%;
+        }
+
+        .content h2 {
+            font-size: 4.5rem;
+            margin-bottom: 0;
+        }
+
+        /* The green text from your screenshot */
+        .highlight {
+            font-size: 4.5rem;
+            color: #76ff03; 
+            margin-top: -15px;
+            margin-bottom: 25px;
+        }
+
+        .content p {
+            max-width: 650px;
+            font-size: 1.1rem;
+            line-height: 1.7;
+            opacity: 0.9;
+        }
+
+        .features-section {
+    padding: 100px 8%;
+    /* Replace the URL with your thumbs-up image */
+    background: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)), 
+                url('https://images.unsplash.com/photo-1521791136364-798a7bc0d262?q=80&w=2070');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed; /* This creates a nice parallax effect */
+    color: white;
+    text-align: left;
+}
+
+.features-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.feature-box {
+    flex: 1;
+}
+
+.feature-box h3 {
+    font-size: 1.2rem;
+    color: white; /* Keeps titles white */
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+.feature-box p {
+    font-size: 1rem;
+    line-height: 1.5;
+    opacity: 0.9;
+    color: #f0f0f0;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .features-container {
+        flex-direction: column;
+        gap: 50px;
+    }
+}
+
+.mission-vision {
+    padding: 80px 10%;
+    background-color: #f9f9f9;
+    color: #333;
+}
+
+.mission-container {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+
+.mission-image {
+    flex: 1;
+}
+
+.mission-image img {
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.mission-text {
+    flex: 1;
+}
+
+.tag {
+    font-size: 0.9rem;
+    font-weight: bold;
+    color: #2c3e50;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.goal-item h2 {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+    color: #1a1a1a;
+}
+
+.goal-item p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: #555;
+}
+
+.divider {
+    margin: 40px 0;
+    border: 0;
+    border-top: 1px solid #ddd;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .mission-container {
+        flex-direction: column;
+    }
+}
+
+.main-footer {
+    background-color: #f1f3f5; /* Light grey background to match screenshot */
+    padding: 60px 10% 20px 10%;
+    color: #333;
+    font-size: 0.9rem;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+.footer-col {
+    flex: 1;
+}
+
+.footer-logo h1 {
+    color: #2b5d34; /* Green color from your logo */
+    font-size: 2.2rem;
+    margin-bottom: 0;
+}
+
+.footer-logo p {
+    font-size: 0.75rem;
+    margin-bottom: 20px;
+}
+
+.footer-desc {
+    line-height: 1.6;
+}
+
+.footer-col h3 {
+    font-size: 1.2rem;
+    margin-bottom: 25px;
+    color: #000;
+}
+
+.footer-col ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-col ul li {
+    margin-bottom: 12px;
+}
+
+.footer-col ul li a {
+    text-decoration: none;
+    color: #333;
+    transition: 0.3s;
+}
+
+.footer-col ul li a:hover {
+    color: #4CAF50;
+}
+
+.copyright {
+    border-top: 1px solid #ddd;
+    padding-top: 20px;
+    text-align: center;
+    font-size: 0.8rem;
+    color: #777;
+}
+
+/* Responsive for mobile */
+@media (max-width: 768px) {
+    .footer-container {
+        flex-direction: column;
+    }
+}
+    </style>
+
+
+
+</head>
+<body>
+
+    <div class="main-container">
+        <header>
+            <div class="logo">
+                <h1>CERID</h1>
+                <p>People. Passion</p>
+            </div>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="services.html">Services</a>
+                <a href="contacts.html">Contact</a>
+            </nav>
+        </header>
+
+        <main class="content">
+            <h2>Welcome to</h2>
+            <h1 class="highlight">CERID TASKFLOW LIMITED</h1>
+            
+            <p>
+                CERID is your go-to agency for creative labour solutions. Our tried and tested 
+                formula ensures that you are able to maximise on the labour component of your 
+                product or service cycle thus freeing up your business human capital.
+            </p>
+        </main>
+    </div>
+
+</body>
+
+</html>
+
+<section class="details-section">
+    <div class="container">
+        
+        <div class="column">
+            <h3>NAVIGATING LABOUR CHALLENGES IN A VOLATILE BUSINESS ENVIRONMENT</h3>
+            <p>In today's fast-paced and unpredictable business landscape, <strong>time and precision are everything</strong>. Your product or service may be tailored to meet unique customer needs—but its shelf life is short. It must reach the client in <strong>premium condition and without delay</strong>.</p>
+            <p>In this environment, timing is critical. Customers have limited time and attention; if you can't deliver when expected, they'll simply turn to someone who can. At the same time, demand for products and services often <strong>fluctuates with the seasons</strong>.</p>
+            
+            <h3 class="sub-heading">SCALABLE LABOUR SOLUTIONS</h3>
+            <p>To remain competitive and profitable, companies must find the right balance: <strong>scaling up during busy periods and scaling down when things slow</strong>. However, this is easier said than done—especially under most labour laws. This makes it increasingly difficult to manage seasonal or project-based labour needs.</p>
+        </div>
+
+        <div class="column">
+            <h3 class="star-heading">☆ THIS IS WHERE CERID COMES IN</h3>
+            <p>We specialise in providing <strong>reliable staffing solutions</strong> tailored to your business requirements.</p>
+            
+            <p>Whether you are looking for human resource solutions in the category of:</p>
+            <ul class="labour-list">
+                <li>Full-time support staff</li>
+                <li>Short-term contract staff</li>
+                <li>Project-based workforce solutions</li>
+                <li>Casual or temporary staff</li>
+            </ul>
+
+            <p>Our workforce solutions help you navigate labour fluctuations efficiently, ensuring you're <strong>fully staffed when it matters most</strong>, and lean during slower periods.</p>
+            
+            <p>By outsourcing your variable labour needs to Limma, we help you <strong>take the guesswork out of workforce planning</strong>. This frees up your Human Resource department to focus on nurturing and managing your core team—while we take care of the rest.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="features-section">
+    <div class="features-container">
+        
+        <div class="feature-box">
+            <h3>Full Client Satisfaction</h3>
+            <p>Its our priority to make sure you are not just satisfied, but you are FULLY satisfied</p>
+        </div>
+
+        <div class="feature-box">
+            <h3>PROFESSIONAL STAFF</h3>
+            <p>We make sure to recruit very professional staff strictly following the goals and needs of your company.</p>
+        </div>
+
+        <div class="feature-box">
+            <h3>PERSONALISED SERVICES</h3>
+            <p>We don't believe in a one fits all service, we customize it to fit our clients' individual needs.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="mission-vision">
+    <div class="mission-container">
+        
+        <div class="mission-image">
+            <img src="images folder/thumbs up.png" alt="Our Goals"> </div>
+
+        <div class="mission-text">
+            <div class="goal-item">
+                <span class="tag">🍃 THE GOAL</span>
+                <h2>Our Mission</h2>
+                <p>To be recognized as the industry leader in all facets of staff supply solutions and managing engagement related liabilities.</p>
+            </div>
+
+            <hr class="divider">
+
+            <div class="goal-item">
+                <span class="tag">🍃 THE OUTLOOK</span>
+                <h2>Our Vission</h2>
+                <p>To design, attract, build and ignite human capital talent with high regard for specific staffing needs.</p>
+            </div>
+        </div>
+
+    </div>
+
+    <footer class="main-footer">
+    <div class="footer-container">
+        
+        <div class="footer-col">
+            <div class="footer-logo">
+                <h1>CERID</h1>
+                <p>People. Passion</p>
+            </div>
+            <p class="footer-desc">
+                At CERID TASKFLOW Limited, we have a passion for purpose and a passion for people. That is why at our place we make sure to give you a personalised service in line with our passion.
+            </p>
+        </div>
+
+        <div class="footer-col">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="contacts.html">Contact</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h3>Services</h3>
+            <ul>
+                <li>Employee Relations</li>
+                <li>Industrial Relations</li>
+                <li>Health Safety and Environment</li>
+                <li>Relations</li>
+                <li>Government Relations</li>
+                <li>Recruitment</li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h3>Address</h3>
+            <p>ALONG CATHERINE NDEREBA ROAD</p>
+        </div>
+
+    </div>
+
+    <div class="copyright">
+        <p>Copyright © 2026 CERID All rights reserved.</p>
+    </div>
+</footer>
+</section>
+
